@@ -1,175 +1,179 @@
 
-<h1 align="center">Hi 👋, I'm Solomon Owamani</h1>
-<h3 align="center">Java Backend Developer from Uganda 🇺🇬</h3>
 
-<p align="center">
-  <a href="https://www.chanzosystems.com/">Chanzo Systems</a> •
-  <a href="https://broombergmedia.com/">Broomberg Creatives</a> •
-  <a href="https://github.com/owamani44">GitHub</a>
-</p>
 
-- 🔭 I'm currently building backend systems and business applications at **[Chanzo Systems](https://www.chanzosystems.com/)**
-- 🌱 I'm currently deepening my knowledge of **Java, Spring Boot, System Design and Distributed Systems**
-- 👨‍💻 I'm developing **Shulezo**, a school management platform, and **PayFlow**, a payment processing backend.
-- 💼 I've developed and deployed business websites, including **[Broomberg Creatives](https://broombergmedia.com/)**.
-- 🛠️ I enjoy building **REST APIs, backend architectures and database-driven applications**.
-- 💬 Ask me about **Java, Spring Boot, Spring Security, PostgreSQL, Docker, Kafka and REST APIs**
-- 📫 Reach me at **owamani44@gmail.com**
-- 📍 Kampala, Uganda | Open to remote opportunities
 
----
 
-## 🚀 Projects & Products
 
-### 1. [Chanzo Systems](https://www.chanzosystems.com/)
-**Founder & Software Engineer**
 
-A technology company focused on developing business applications, APIs and software solutions.
 
-- Building digital products and SaaS solutions.
-- Developing backend systems and API-driven applications.
-- Managing application deployment and infrastructure.
 
-### 2. [Broomberg Creatives](https://broombergmedia.com/)
-**Client Project | Web & Backend Development**
 
-A digital portfolio platform for a Dubai-based photography and videography business.
 
-- Developed a responsive business website.
-- Built backend content management functionality.
-- Integrated PostgreSQL for application data.
-- Worked on deployment and media management.
 
-**Technologies:** React, TypeScript, Java, Spring Boot, PostgreSQL.
 
-### 3. Shulezo – School Management Platform
-**SaaS Product | Backend Development**
 
-A school management platform designed to simplify school administration and academic operations.
 
-- Developing backend services with Java and Spring Boot.
-- Working on multi-tenant database architecture.
-- Designing domain entities and business logic.
 
-**Technologies:** Java, Spring Boot, PostgreSQL, React.
 
-[View Repository](https://github.com/owamani44/Shule360-UI)
 
-### 4. PayFlow – Payment Processing Backend
-**Backend Engineering | In Development**
 
-A backend project exploring reliable payment collection and transaction lifecycle management.
 
-- Payment initiation and transaction tracking.
-- Pending and confirmed payment states.
-- Idempotency and duplicate transaction prevention.
-- Provider confirmation and reconciliation.
-- Secure API access and authorization.
 
-**Technologies:** Java, Spring Boot, PostgreSQL, Spring Security.
 
-### 5. Air Pollution Monitoring System
-**Embedded Systems | Arduino & C++**
 
-An Arduino-based environmental air pollution monitoring project.
 
-[View Repository](https://github.com/owamani44/Air_Pollution_Monitoring_System)
 
----
 
-## 🛠️ Languages and Tools
 
-### Backend Development
-<p align="left">
-  <a href="https://www.java.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  </a>
-  <a href="https://spring.io/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40"/>
-  </a>
-</p>
 
-### Databases
-<p align="left">
-  <a href="https://www.postgresql.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  </a>
-</p>
 
-### Infrastructure & Tools
-<p align="left">
-  <a href="https://www.docker.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.postman.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
-  </a>
-  <a href="https://kafka.apache.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Apache Kafka" width="40" height="40"/>
-  </a>
-</p>
 
-### Additional Technologies
-<p align="left">
-  <a href="https://www.typescriptlang.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  </a>
-  <a href="https://react.dev/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  </a>
-</p>
 
----
 
-## 📚 Currently Learning
 
-- Software Architecture and System Design
-- Distributed Systems and Event-Driven Architecture
-- Cloud Infrastructure and CI/CD
-- Microservices and Modular Backend Applications
-- AI Integration with Spring AI
 
----
 
-## 📊 GitHub Statistics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=owamani44&show_icons=true&locale=en&layout=compact" alt="Top Languages"/>
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=owamani44&show_icons=true&locale=en" alt="GitHub Statistics"/>
-</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=owamani44" alt="GitHub Streak"/>
-</p>
 
----
 
-## 🤝 Connect with me
 
-<p align="left">
-  <a href="https://linkedin.com/in/solomon_owamani" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
-  </a>
-  <a href="https://twitter.com/origino97" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40"/>
-  </a>
-  <a href="mailto:owamani44@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" alt="Email"/>
-  </a>
-</p>
 
-<p align="center">
-  <i>"Building reliable software, solving real problems, and growing through engineering."</i>
-</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1 align="center">Hi 👋, I'm Solomon Owamani</h1> <h3 align="center">Java Backend Developer | Spring Boot | Software Engineering</h3><p align="center"> <a href="https://www.chanzosystems.com/"> <img src="https://img.shields.io/badge/Chanzo_Systems-Visit_Website-000080?style=for-the-badge" alt="Chanzo Systems website" /> </a> <a href="https://broombergmedia.com/"> <img src="https://img.shields.io/badge/Broomberg_Creatives-Visit_Website-25A56A?style=for-the-badge" alt="Broomberg Creatives website" /> </a> </p>
+I'm a software developer based in Kampala, Uganda, focused on designing and building backend systems, REST APIs and business applications. My primary stack is Java and Spring Boot, with practical experience working across relational databases, application security, frontend integration and deployment.
+
+I enjoy taking a business requirement, understanding the underlying problem, and turning it into maintainable software. I'm particularly interested in backend architecture, data modelling, multi-tenant applications, transaction processing and reliable system design.
+
+I'm also the founder of Chanzo Systems, where I work on software products and digital solutions for businesses.
+
+🔭 Building: Backend applications and SaaS products through Chanzo Systems.
+🧩 Working on: Shulezo, a school management platform, and PayFlow, a payment-processing backend project.
+🏗️ Engineering interests: API design, business logic, database architecture, security and system reliability.
+🚀 Deployment: Containerized applications and production deployments with Docker, Linux and Coolify.
+🌱 Currently developing: Deeper skills in system design, distributed systems, cloud infrastructure and AI integration.
+💬 Discuss with me: Java, Spring Boot, REST APIs, PostgreSQL, Docker, Spring Security, Kafka and gRPC.
+📫 Contact: owamani44@gmail.com
+📍 Location: Kampala, Uganda | Open to backend engineering opportunities.
+🚀 What I Bring
+Backend engineering: Build API-driven applications and implement business rules using Java and Spring Boot.
+Data and persistence: Model relational data and work with PostgreSQL, SQL and tenant-aware data structures.
+Application security: Work with authentication, authorization and Spring Security fundamentals.
+System thinking: Consider domain boundaries, data integrity, maintainability and failure scenarios when designing application behaviour.
+Delivery and operations: Build, containerize, deploy and troubleshoot applications using Docker, Linux and Coolify.
+Product ownership: Translate business needs into software features, from initial requirements through implementation and deployment.
+💻 Selected Projects & Products
+1. Chanzo Systems
+Founder & Software Engineer | Software Products and Business Solutions
+
+Chanzo Systems is a technology company focused on building business applications, APIs and software solutions. Alongside developing the company's digital presence, I work on product ideas and the technical foundations for business-oriented software.
+
+Built and deployed the company's public-facing website.
+Work on backend applications, API-driven solutions and SaaS product development.
+Manage application deployment and infrastructure tasks, including Docker-based deployments.
+Explore practical business automation and AI-enabled software capabilities.
+Areas: Java, Spring Boot, REST APIs, Docker, Linux, application deployment.
+
+Website: www.chanzosystems.com
+
+2. Broomberg Creatives
+Client Project | Full-Stack Web Development
+
+A portfolio and content platform for a Dubai-based creative business specializing in photography, videography and visual storytelling. The project combines a public-facing website with backend content-management functionality.
+
+Developed the website using React and TypeScript.
+Built backend functionality for managing portfolio and website content.
+Used PostgreSQL for application data and integrated media-management workflows.
+Configured deployment and production infrastructure for the application.
+Technologies: React, TypeScript, Java, Spring Boot, PostgreSQL.
+
+Live website: broombergmedia.com
+
+3. Shulezo – School Management Platform
+SaaS Product | Backend Engineering
+
+Shulezo is a school management platform intended to simplify school administration and academic operations. My focus is on the backend domain model, business logic and tenant-aware data architecture.
+
+Develop backend services with Java and Spring Boot.
+Design domain entities and relationships for school administration workflows.
+Work on a schema-per-tenant approach to isolate school data.
+Build API-driven functionality for the platform.
+Technologies: Java, Spring Boot, PostgreSQL, Hibernate, React.
+
+Repository: Shulezo UI (currently named Shule360-UI)
+
+4. PayFlow – Payment Processing Backend
+Backend Engineering Project | In Development
+
+PayFlow is a backend project focused on the core workflow of collecting and tracking payments. It explores the business rules and reliability concerns involved in payment processing, rather than treating payment handling as a simple API call.
+
+Current engineering focus:
+
+Payment initiation and transaction lifecycle management.
+Explicit pending, successful and failed payment states.
+Idempotency and duplicate-request prevention.
+Provider confirmation and transaction reconciliation.
+Secure API access and business-level authorization.
+Planned technology stack: Java, Spring Boot, PostgreSQL, Spring Security.
+
+5. Air Pollution Monitoring System
+Embedded Systems | Arduino and C++
+
+An Arduino-based project focused on environmental air-pollution monitoring. This project reflects my earlier background in Electronic Communication Engineering and hands-on experience with hardware programming.
+
+Technologies: C++, Arduino, embedded systems.
+
+Repository: Air Pollution Monitoring System
+
+🛠️ Languages and Tools
+Backend Development
+<p align="left"> <a href="https://www.java.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" /> </a> <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40" /> </a> </p>
+Core: Java, Spring Boot, Spring Security, REST API development, object-oriented programming, backend application architecture.
+
+Databases and Data Management
+<p align="left"> <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40" /> </a> </p>
+Core: PostgreSQL, SQL, relational database design, entity modelling and data persistence.
+
+Infrastructure and Development Tools
+<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40" /> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" /> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40" /> </a> <a href="https://www.postman.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40" /> </a> </p>
+Tools: Docker, Linux, Git, GitHub, Postman, Coolify and application deployment.
+
+Additional Technologies
+<p align="left"> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" /> </a> <a href="https://react.dev/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40" /> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" /> </a> <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" /> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Apache Kafka" width="40" height="40" /> </a> </p>
+Also work with and explore: React, TypeScript, JavaScript, C++, Apache Kafka and gRPC.
+
+📚 Currently Learning and Exploring
+Software architecture, system design and domain modelling.
+Distributed systems and event-driven architecture.
+Cloud infrastructure, CI/CD and production operations.
+Secure, reliable and maintainable backend applications.
+AI integration with Spring AI.
+📊 GitHub Statistics
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=owamani44&show_icons=true&hide_title=true&rank_icon=github" alt="Solomon's GitHub statistics" /> </p><p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=owamani44&layout=compact&langs_count=8" alt="Most-used programming languages" /> </p><p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=owamani44" alt="GitHub contribution streak" /> </p>
+🤝 Connect with Me
+<p align="left"> <a href="https://linkedin.com/in/solomon_owamani" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /> </a> <a href="mailto:owamani44@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /> </a> <a href="https://github.com/owamani44" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /> </a> </p>
+Location: Kampala, Uganda
+Email: owamani44@gmail.com
+LinkedIn: linkedin.com/in/solomon_owamani
+
+<p align="center"> <i>Building reliable software, solving real problems, and growing through engineering.</i> </p>
+
+
+
+
