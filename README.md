@@ -78,7 +78,8 @@ I'm also a co-founder of Chanzo Systems, where I work on software products and d
       </td>
       <td>Java, Spring Boot, PostgreSQL, Hibernate, React</td>
       <td>
-        <a href="https://github.com/owamani44/Shule360-UI">UI Repository</a>
+        Under development
+      <a href="https://github.com/owamani44/Shule360-UI">UI Repository</a>
       </td>
     </tr>
     <tr>
