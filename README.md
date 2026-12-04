@@ -10,7 +10,7 @@
 
 I enjoy understanding business problems and translating them into maintainable software. I'm particularly interested in backend architecture, data modelling, multi-tenant applications, transaction processing and reliable system design.
 
-I'm also the founder of Chanzo Systems, where I work on software products and digital solutions for businesses.
+I'm also a co-founder of Chanzo Systems, where I work on software products and digital solutions for businesses.
 - 🔭 Building: Backend applications and SaaS products through Chanzo Systems.
 - 🧩 Working on: Shulezo, a school management platform, and PayFlow, a payment-processing backend project.
 - 🏗️ Engineering interests: API design, business logic, database architecture, security and system reliability.
@@ -41,7 +41,7 @@ I'm also the founder of Chanzo Systems, where I work on software products and di
   <tbody>
     <tr>
       <td><strong>Chanzo Systems</strong></td>
-      <td>Founder & Software Engineer</td>
+      <td>Co-Founder & Software Engineer</td>
       <td>
         Technology company focused on business applications, APIs and software solutions.
         Built and deployed the public-facing website; developing product ideas and technical
