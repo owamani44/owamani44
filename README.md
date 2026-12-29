@@ -83,15 +83,12 @@ I'm also a co-founder of Chanzo Systems, where I work on software products and d
       </td>
     </tr>
     <tr>
-      <td><strong>PayFlow – Payment Processing Backend</strong></td>
+      <td><strong> Drink Depot Stock & Cash Balancing System </strong></td>
       <td>Backend Engineering Project; In Development</td>
       <td>
-        Backend project exploring payment collection workflows and payment-processing
-        reliability. Focus areas include payment initiation and lifecycle tracking,
-        pending/successful/failed states, idempotency, duplicate-request prevention,
-        provider confirmation, reconciliation and secure API authorization.
+        Full-stack Development; In Development  Stock tracking and cash balancing system for drink depots, built entirely in Java with a Vaadin web UI and a Spring Boot backend.  Java, Spring Boot, Vaadin  In Development
       </td>
-      <td>Planned: Java, Spring Boot, PostgreSQL, Spring Security</td>
+      <td>Planned: Java, Spring Boot, PostgreSQL, Spring Security , Vaadin</td>
       <td>In Development</td>
     </tr>
     <tr>
@@ -164,14 +161,9 @@ Additional Technologies
 - Cloud infrastructure, CI/CD and production operations.
 - Secure, reliable and maintainable backend applications.
 - AI integration with Spring AI.
-📊 GitHub Statistics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=owamani44&show_icons=true&hide_title=true&rank_icon=github" alt="Solomon's GitHub statistics" />
-</p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=owamani44&layout=compact&langs_count=8" alt="Most-used programming languages" />
-</p><p align="center">
+ GitHub Statistics
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=owamani44" alt="GitHub contribution streak" />
-</p>🤝 Connect with Me
+</p> Connect with Me
 <p align="left">
   <a href="https://linkedin.com/in/solomon_owamani" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
